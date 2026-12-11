@@ -1,0 +1,5 @@
+# Generated from the combos section of randomcontainers/tcpreplay package.yml by randomcontainers/ci.
+# Do not edit; change package.yml in randomcontainers/tcpreplay instead.
+name: tcpreplay-tcpdump
+owner: tcpreplay
+with: [tcpdump]
